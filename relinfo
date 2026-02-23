@@ -1,0 +1,4 @@
+
+# Added by pim
+import datetime
+self.release_info = {'comment': None, 'format_version': None, 'image': None, 'p4change': None, 'meta': u'None', 'id': 1393504, 'branch_id': 17103, 'label': None, 'platform': u'any', 'state': 0, 'version': u'6.2.9', 'role': 4, 'rel': 4, 'type': u'c', 'product': u'gplinuxrpm', 'branch': u'gp/release/6.2.8_linux', 'publish_id': u'44', 'variant': None, 'source_type': None, 'base': None, 'date': datetime.datetime(2025, 7, 27, 14, 41, 25, 738470, tzinfo=<django.utils.timezone.FixedOffset object at 0x10ec4ecd0>), 'format_id': None, 'format_data': None, 'repository_name': u'gpl_6_2_9', 'name': u'PanGPLinux', 'githash': u'f41915c42461e15402106f1e7692165d274d122d', 'flags': u'app_package,insecure', 'source_id': None, 'gitdate': 1753650577}
